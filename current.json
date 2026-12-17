@@ -1,1 +1,1 @@
-{"checked":"2026-12-17T15:26:05.993Z","components":{"website":{"status":"up","ms":533},"app":{"status":"up","ms":460},"db":{"status":"up","ms":460},"order":{"status":"up","ms":446},"mail":{"status":"up","ms":460}}}
+{"checked":"2026-12-17T19:52:32.857Z","components":{"website":{"status":"up","ms":630},"app":{"status":"down","ms":309},"db":{"status":"unknown","ms":309},"order":{"status":"down","ms":306},"mail":{"status":"unknown","ms":309}}}
